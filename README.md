@@ -22,9 +22,6 @@ lockfiles for CLI tools: a Cargo.lock for the jq, kubectl and apt packages a rep
 **[pyRanoid](https://github.com/omnone/pyRanoid)** · Python
 hides encrypted files inside ordinary images (AES-256-GCM with Argon2id or RSA-4096), with a GTK4 app and a CLI
 
-**[CHORD-Simulation](https://github.com/omnone/CHORD-Simulation)** · Python
-a simulation of the Chord distributed hash table, built to understand how nodes join, leave and fail
-
 ---
 
 ## things I try to keep in mind
